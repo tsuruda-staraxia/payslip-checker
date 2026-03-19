@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "title": "Kiểm Tra Phiếu Lương Nhật Bản",
+    "description": "Kiểm tra phiếu lương Nhật Bản của bạn. Xác minh tiền làm thêm giờ, bảo hiểm xã hội và thuế."
+  },
+  "common": {
+    "calculate": "Tính toán",
+    "reset": "Đặt lại",
+    "result": "Kết quả",
+    "loading": "Đang tính..."
+  },
+  "form": {
+    "title": "Nhập thông tin phiếu lương",
+    "baseSalary": "Lương cơ bản tháng (¥)",
+    "baseSalaryHint": "Lương cố định trước khi tính thêm giờ",
+    "actualWorkingHours": "Số giờ làm việc thực tế",
+    "scheduledWorkingHours": "Số giờ làm việc theo kế hoạch",
+    "scheduledWorkingHoursHint": "Thường là 160–176 giờ/tháng",
+    "overtimeHours": "Số giờ làm thêm",
+    "overtimeHoursHint": "Giờ làm vượt quá số giờ theo kế hoạch",
+    "lateNightHours": "Giờ làm đêm (22:00–05:00)",
+    "holidayHours": "Giờ làm ngày lễ",
+    "age": "Tuổi",
+    "employmentType": "Loại hợp đồng",
+    "fullTime": "Toàn thời gian",
+    "partTime": "Bán thời gian"
+  },
+  "result": {
+    "grossPay": "Lương gộp",
+    "netPay": "Lương thực nhận",
+    "deductions": "Các khoản khấu trừ",
+    "overtime": "Tiền làm thêm giờ",
+    "overtimeRegular": "Thêm giờ thường (×1.25)",
+    "overtimeLateNight": "Thêm giờ ban đêm (×1.50)",
+    "overtimeHoliday": "Làm ngày lễ (×1.35)",
+    "healthInsurance": "Bảo hiểm y tế",
+    "welfarePension": "Bảo hiểm hưu trí",
+    "longTermCare": "Bảo hiểm chăm sóc dài hạn",
+    "employmentInsurance": "Bảo hiểm thất nghiệp",
+    "incomeTax": "Thuế thu nhập (tạm khấu)",
+    "inhabitantTax": "Thuế cư trú"
+  },
+  "alerts": {
+    "overtime_not_paid": "⚠️ Bạn có giờ làm thêm nhưng không được trả tiền — điều này có thể vi phạm pháp luật.",
+    "overtime_limit_exceeded": "⚠️ Giờ làm thêm của bạn ({hours} giờ) vượt quá giới hạn 45 giờ/tháng theo quy định pháp luật."
+  },
+  "explainer": {
+    "healthInsurance": "Bảo hiểm y tế chi trả chi phí khám chữa bệnh. Phí đóng chia đều 50/50 giữa bạn và công ty.",
+    "welfarePension": "Bảo hiểm hưu trí (厚生年金) của Nhật. Bạn sẽ nhận lại sau khi về hưu.",
+    "employmentInsurance": "Bảo hiểm thất nghiệp hỗ trợ khi bạn mất việc làm.",
+    "longTermCare": "Bắt buộc từ 40 tuổi. Chi trả dịch vụ chăm sóc người cao tuổi.",
+    "incomeTax": "Thuế thu nhập được khấu trừ hàng tháng và điều chỉnh vào cuối năm (年末調整).",
+    "inhabitantTax": "Thuế cư trú (住民税) tính theo thu nhập năm trước, thu từ tháng 6 hàng năm."
+  }
+}

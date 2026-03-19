@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "title": "Japan Payslip Checker",
+    "description": "Check if your Japanese payslip is correct. Verify overtime pay, social insurance, and tax deductions."
+  },
+  "common": {
+    "calculate": "Calculate",
+    "reset": "Reset",
+    "result": "Result",
+    "loading": "Calculating..."
+  },
+  "form": {
+    "title": "Enter Your Payslip Info",
+    "baseSalary": "Base Monthly Salary (¥)",
+    "baseSalaryHint": "Your fixed monthly wage before overtime",
+    "actualWorkingHours": "Actual Working Hours",
+    "scheduledWorkingHours": "Scheduled Working Hours",
+    "scheduledWorkingHoursHint": "Usually 160–176 hours/month",
+    "overtimeHours": "Overtime Hours",
+    "overtimeHoursHint": "Hours worked beyond your scheduled hours",
+    "lateNightHours": "Late-Night Hours (22:00–05:00)",
+    "holidayHours": "Holiday Working Hours",
+    "age": "Age",
+    "employmentType": "Employment Type",
+    "fullTime": "Full-time",
+    "partTime": "Part-time"
+  },
+  "result": {
+    "grossPay": "Gross Pay",
+    "netPay": "Net Pay (Take-home)",
+    "deductions": "Deductions",
+    "overtime": "Overtime Pay",
+    "overtimeRegular": "Regular Overtime (×1.25)",
+    "overtimeLateNight": "Late-Night Overtime (×1.50)",
+    "overtimeHoliday": "Holiday Work (×1.35)",
+    "healthInsurance": "Health Insurance",
+    "welfarePension": "Welfare Pension",
+    "longTermCare": "Long-term Care Insurance",
+    "employmentInsurance": "Employment Insurance",
+    "incomeTax": "Income Tax (Withheld)",
+    "inhabitantTax": "Inhabitant Tax"
+  },
+  "alerts": {
+    "overtime_not_paid": "⚠️ You have overtime hours but no overtime pay — this may be illegal.",
+    "overtime_limit_exceeded": "⚠️ Your overtime ({hours}h) exceeds the 45-hour monthly legal guideline."
+  },
+  "explainer": {
+    "healthInsurance": "Health insurance covers medical expenses. Premium is shared 50/50 between you and your employer.",
+    "welfarePension": "Welfare pension (厚生年金) is Japan's company pension. You'll receive it after retirement.",
+    "employmentInsurance": "Employment insurance pays unemployment benefits if you lose your job.",
+    "longTermCare": "Long-term care insurance is required from age 40. Covers elderly care services.",
+    "incomeTax": "Monthly income tax is withheld from your pay and adjusted at year-end (年末調整).",
+    "inhabitantTax": "Inhabitant tax (住民税) is based on last year's income, collected starting June each year."
+  }
+}

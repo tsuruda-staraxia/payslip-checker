@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "title": "日本工资单检查器",
+    "description": "检查您的日本工资单是否正确。验证加班费、社会保险和税款扣除。"
+  },
+  "common": {
+    "calculate": "计算",
+    "reset": "重置",
+    "result": "结果",
+    "loading": "计算中..."
+  },
+  "form": {
+    "title": "输入工资单信息",
+    "baseSalary": "月基本工资（¥）",
+    "baseSalaryHint": "加班前的固定月薪",
+    "actualWorkingHours": "实际工作小时数",
+    "scheduledWorkingHours": "计划工作小时数",
+    "scheduledWorkingHoursHint": "通常为每月160–176小时",
+    "overtimeHours": "加班小时数",
+    "overtimeHoursHint": "超过计划小时数的工作时间",
+    "lateNightHours": "深夜工作小时数（22:00–05:00）",
+    "holidayHours": "节假日工作小时数",
+    "age": "年龄",
+    "employmentType": "雇用类型",
+    "fullTime": "全职",
+    "partTime": "兼职"
+  },
+  "result": {
+    "grossPay": "税前工资",
+    "netPay": "实发工资",
+    "deductions": "扣除项",
+    "overtime": "加班费",
+    "overtimeRegular": "普通加班（×1.25）",
+    "overtimeLateNight": "深夜加班（×1.50）",
+    "overtimeHoliday": "节假日工作（×1.35）",
+    "healthInsurance": "健康保险",
+    "welfarePension": "厚生年金",
+    "longTermCare": "介护保险",
+    "employmentInsurance": "雇用保险",
+    "incomeTax": "所得税（预扣）",
+    "inhabitantTax": "住民税"
+  },
+  "alerts": {
+    "overtime_not_paid": "⚠️ 您有加班时间但没有加班费——这可能违法。",
+    "overtime_limit_exceeded": "⚠️ 您的加班时间（{hours}小时）超过了每月45小时的法定上限。"
+  },
+  "explainer": {
+    "healthInsurance": "健康保险用于支付医疗费用。保费由您和公司各负担50%。",
+    "welfarePension": "厚生年金是日本的企业养老金，退休后可以领取。",
+    "employmentInsurance": "雇用保险在失业时提供失业补贴。",
+    "longTermCare": "介护保险从40岁起强制缴纳，用于支付老年护理服务费用。",
+    "incomeTax": "所得税每月从工资中预扣，年末进行年末调整（年末調整）。",
+    "inhabitantTax": "住民税根据上一年收入计算，从每年6月开始征收。"
+  }
+}
